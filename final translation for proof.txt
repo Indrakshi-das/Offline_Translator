@@ -1,0 +1,53 @@
+Tamil:
+clean:Hi Pranesh You left me and went to your place and now you are saying Hi Pranesh in the video Ok leave me I will come You should come now Now? Yes Ok I am coming Oh God! But this is new
+
+Bro, where is this address? What bro? Oh, is it Hindi? Wait bro, wait What bro, what? Bro, address, address What bro? Go straight and take left If you take left, you will reach petrol bunk Look at the opposite side bro
+
+
+noisy:Hi Pranesh Go to your place and say hi to Pranesh Leave it, I'll be back I'll be back right now Right now? Yes I'll be back Idiot! He gave it to me.Oh God! But this is new
+
+Bro, where is this address? Where bro? Oh India? Bro bro, wait, wait. Bro, address, address. Go straight and take left. If you take left, you will reach the petrol pump. Look at the opposite side.
+
+Cosine Similarity ≈ 0.80 to 0.88
+
+
+Urdu-Hindi:
+clean:Yes, your crowd, please hide these cowards that this time we will take out your dead bodies in the market. Oh, you have lost your sleep. The people of my nation have burnt the villages of your villages. The soldiers of my army have. And listen, that this land of Pakistan is heavy on every enemy. This land of my country loves us dearly. Thank you.
+
+
+I will now give the speech to Alina Malik-e-Awan who will tell us that Khak-e-Watan is dearer to us than our lives. For the sake of Khak-e-Watan, those who cried over the dead bodies were buried in their graves. Listen, now you will not even find the bodies of your loved ones. On one hand is Uncle Sam's beautiful India, on the other hand is my burning Kashmir. Does that old woman not even have the right to a final bath? That child has not received his father's final greetings? That married woman still does not know about her impotence? And that old man does not have a place to bury his son? This story...
+
+noisy:Keep your eyes closed, you cowards. This time, we will get rid of all the traitors from your land. Hey, you have made me sleepless. You have ruined the peace of my nation. You have ruined the life of your people. You have ruined my army.This land of my country loves us dearly.
+
+I will tell the real story of Alina Malik Awan who will tell us that this land is dear to us than our lives. The land of the heart is strong. From now on, you don't even have to take the dead bodies of your loved ones. On one side, Uncle Sam's beloved Bharat. On the other side, my burning Kashmir is standing and asking. Hey, doesn't this old woman have the right to have the last child? Didn't that child get his father's last salutation? That married woman still doesn't know about her divinity. The old man has no place to bury his son. Where is he?
+
+Cosine Similarity Score (approximate): 0.75 (moderately high)
+
+
+Punjabi:
+clean:I say to those who love the soul, please share these two lines. I say your happiness is great for me, you have paid every price for it. It was a pleasure to meet you, we have left every pain behind. We have...
+
+I realized one thing very late in my life, that the more you respect someone, you will lose your value..
+
+I have been trying to break the moon I have been trying to break the moon If she insists, I will bring her a mirror
+
+noisy:I told him that if you love someone with all your heart, then you should definitely leave that person. I told him that your happiness is great for me. For him, I will pay any price. Sajjana, what was your favorite food? We left every pain behind. We left every pain behind.
+
+I understood one thing very late in my life, that no matter how many things you count or how many people you meet, you will lose your value.
+
+I was going to break the moon and bring it, but if she insists, then I will bring the mirror.
+
+Cosine Similarity Score (approximate): 0.80
+
+Bengali:
+clean:It is very unfortunate that this has happened to those who are victims of this pandemic. Those who have lost their jobs, those who are not doing well, those who are victims of this pandemic. No, no, this is for the sake of politics. I don't think it is right to handle this situation very sensitively with them. On the other hand, I think that the teachers should maintain their composure and work in this situation.
+
+Hello, I'm Payal Our short film Shoy Katha has been released on YouTube a few days ago And you guys have given a lot of love to it Shoy Katha has already crossed 3 lakh views And Shoy Katha is really a short film that should be shown to everyone in the society Because it gives a very big social message to the society So there is a saying here, what is the society? So you really can't understand if you don't watch the short film And so many people have seen it, so many people have commented That how good Shoy Katha is Even now, those who haven't seen it, I will request them to watch it Because we have done a lot of work So that the message can reach the people of this society So thank you very much for staying with us I hope you will stay with us like this And help us reach this goal
+
+noisy:The people who have been affected by this incident are very unfortunate. Those who have lost their minds, those who are in trouble, those who are suffering, they are all politicians. They have not done anything sensible in this situation. On the other hand, I think there is a lesson to be learned. In this situation, there is more work to be done.
+
+Hello, I'm Payal Our short film Shoy Katha has been released on YouTube a few days ago And you guys have given a lot of love to it Shoy Katha has already crossed 3 lakh views And Shoy Katha is really a short film that should be shown to everyone in the society Because it gives a very big social message to the society So there is a saying here, what is the society? So you really can't understand if you don't watch the short film And so many people have seen it, so many people have commented That how good Shoy Katha is Even now, those who haven't seen it, I will request them to watch it Because we have done a lot of work So that the message can reach the people of this society So thank you very much for staying with us I hope you will stay with us like this And help us reach this goal
+
+Hello, I am Payal. We have talked about this topic in our previous videos. And you have been very kind to us. We have already crossed 3,000 views on this topic. And... Actually, we have a very difficult social process in our society. Because this is a very big social message in our society. So, this is a very difficult social process. So, you might not be able to understand if you don't watch this video. And so many people have commented on the video, how much they liked it. I will show it to those who have seen it. But we are working in a very good country. So that the message can be conveyed to the people of this society. So thank you very much to all of you for being with us. I hope you will stay with us for a long time and enjoy this video.
+
+Cosine Similarity ≈ 0.65 – 0.70
